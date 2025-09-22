@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+    <style>
+        .header{
+            display: flex;
+            justify-content: space-between;
+        }
+        .sidebar{
+            background-color: aqua;
+            height: 150px;
+            width: 100%;
+        }
+        .head{
+            background-color: blue;
+            height: 150px;
+            width: 100%;
+        }
+        .main{
+            background-color: rgb(182, 29, 182);
+             height: 300px;
+            width: 100%;
+        }
+        .container{
+            padding: 10px;
+            display: flex;
+            justify-content: space-around;
+        }
+         .container1{
+            padding: 10px;
+            display: flex;
+            justify-content: space-around;
+        }
+        .content{
+            background-color: brown;
+            height: 200px;
+            width: 400px;
+        }
+        @media(max-width:1200px) {
+            .container{
+                flex-basis: 100px;
+            }   
+        }
+        @media(max-width:768px){
+            .main{
+                flex-basis: 600px;
+            }
+             .container,.container1{
+               flex-basis: 400px;
+            } 
+        }
+        
+       
+    </style>
+</head>
+<body>
+<div class="header">
+
+    <div class="sidebar">sidebar</div>
+
+    <div class="head">header</div>
+</div>
+    <div class="main">main</div>
+
+<div class="container">
+
+    <div class="content">content</div>
+     <div class="content">content</div>
+      <div class="content">content</div>
+</div>
+
+<div class="container1">
+    <div class="content">content</div>
+     <div class="content">content</div>
+      <div class="content">content</div>
+</div>
+</body>
+</html>
